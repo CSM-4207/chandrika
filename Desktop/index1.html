@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Static Site</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #4a90e2;
+      color: white;
+      padding: 1.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background: white;
+      border-radius: 8px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-bottom: 2rem;
+    }
+
+    section h2 {
+      color: #4a90e2;
+      margin-bottom: 1rem;
+      font-weight: 600;
+      font-size: 1.5rem;
+      border-bottom: 2px solid #4a90e2;
+      padding-bottom: 0.3rem;
+    }
+
+    section p {
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background-color: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 1rem 2rem;
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: #4a90e2;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: #1c5dbf;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Static Site</h1>
+  </header>
+  <main>
+    <section>
+      <h2>About This Site</h2>
+      <p>This is a simple static HTML page styled with CSS. It's perfect for deploying on platforms like AWS S3 for fast, reliable hosting.</p>
+    </section>
+    <section>
+      <h2>Features</h2>
+      <ul>
+        <li>Responsive layout</li>
+        <li>Clean modern design</li>
+        <li>Easy to customize</li>
+        <li>Optimized for performance</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Get Started</h2>
+      <p>Upload this file to your S3 bucket, enable static website hosting, and your site will be live instantly.</p>
+      <p>Learn more about <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html" target="_blank" rel="noopener noreferrer">AWS S3 Static Website Hosting</a>.</p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 My Static Site. All rights reserved.
+  </footer>
+</body>
+</html>
